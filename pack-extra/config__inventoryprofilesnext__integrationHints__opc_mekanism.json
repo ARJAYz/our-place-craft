@@ -3,19 +3,15 @@
     "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": -14
+        "horizontalOffset": -52
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": -14
+        "horizontalOffset": -40,
+        "bottom": -12
       },
       "SORT_ROWS": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_CONTAINER": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_PLAYER": {
-        "horizontalOffset": -14
+        "horizontalOffset": -28,
+        "bottom": -24
       }
     }
   },
@@ -23,19 +19,15 @@
     "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": -14
+        "horizontalOffset": -52
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": -14
+        "horizontalOffset": -40,
+        "bottom": -12
       },
       "SORT_ROWS": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_CONTAINER": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_PLAYER": {
-        "horizontalOffset": -14
+        "horizontalOffset": -28,
+        "bottom": -24
       }
     }
   },
@@ -43,19 +35,15 @@
     "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": -14
+        "horizontalOffset": -52
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": -14
+        "horizontalOffset": -40,
+        "bottom": -12
       },
       "SORT_ROWS": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_CONTAINER": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_PLAYER": {
-        "horizontalOffset": -14
+        "horizontalOffset": -28,
+        "bottom": -24
       }
     }
   },
@@ -63,19 +51,15 @@
     "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": -14
+        "horizontalOffset": -52
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": -14
+        "horizontalOffset": -40,
+        "bottom": -12
       },
       "SORT_ROWS": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_CONTAINER": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_PLAYER": {
-        "horizontalOffset": -14
+        "horizontalOffset": -28,
+        "bottom": -24
       }
     }
   },
@@ -83,19 +67,15 @@
     "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": -14
+        "horizontalOffset": -52
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": -14
+        "horizontalOffset": -40,
+        "bottom": -12
       },
       "SORT_ROWS": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_CONTAINER": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_PLAYER": {
-        "horizontalOffset": -14
+        "horizontalOffset": -28,
+        "bottom": -24
       }
     }
   },
@@ -103,19 +83,15 @@
     "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": -14
+        "horizontalOffset": -52
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": -14
+        "horizontalOffset": -40,
+        "bottom": -12
       },
       "SORT_ROWS": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_CONTAINER": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_PLAYER": {
-        "horizontalOffset": -14
+        "horizontalOffset": -28,
+        "bottom": -24
       }
     }
   },
@@ -123,19 +99,15 @@
     "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": -14
+        "horizontalOffset": -52
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": -14
+        "horizontalOffset": -40,
+        "bottom": -12
       },
       "SORT_ROWS": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_CONTAINER": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_PLAYER": {
-        "horizontalOffset": -14
+        "horizontalOffset": -28,
+        "bottom": -24
       }
     }
   },
@@ -143,19 +115,15 @@
     "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": -14
+        "horizontalOffset": -52
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": -14
+        "horizontalOffset": -40,
+        "bottom": -12
       },
       "SORT_ROWS": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_CONTAINER": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_PLAYER": {
-        "horizontalOffset": -14
+        "horizontalOffset": -28,
+        "bottom": -24
       }
     }
   },
@@ -163,19 +131,15 @@
     "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": -14
+        "horizontalOffset": -52
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": -14
+        "horizontalOffset": -40,
+        "bottom": -12
       },
       "SORT_ROWS": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_CONTAINER": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_PLAYER": {
-        "horizontalOffset": -14
+        "horizontalOffset": -28,
+        "bottom": -24
       }
     }
   },
@@ -183,19 +147,15 @@
     "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": -14
+        "horizontalOffset": -52
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": -14
+        "horizontalOffset": -40,
+        "bottom": -12
       },
       "SORT_ROWS": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_CONTAINER": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_PLAYER": {
-        "horizontalOffset": -14
+        "horizontalOffset": -28,
+        "bottom": -24
       }
     }
   },
@@ -203,19 +163,15 @@
     "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": -14
+        "horizontalOffset": -52
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": -14
+        "horizontalOffset": -40,
+        "bottom": -12
       },
       "SORT_ROWS": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_CONTAINER": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_PLAYER": {
-        "horizontalOffset": -14
+        "horizontalOffset": -28,
+        "bottom": -24
       }
     }
   },
@@ -223,19 +179,15 @@
     "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": -14
+        "horizontalOffset": -52
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": -14
+        "horizontalOffset": -40,
+        "bottom": -12
       },
       "SORT_ROWS": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_CONTAINER": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_PLAYER": {
-        "horizontalOffset": -14
+        "horizontalOffset": -28,
+        "bottom": -24
       }
     }
   },
@@ -243,19 +195,15 @@
     "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": -14
+        "horizontalOffset": -52
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": -14
+        "horizontalOffset": -40,
+        "bottom": -12
       },
       "SORT_ROWS": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_CONTAINER": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_PLAYER": {
-        "horizontalOffset": -14
+        "horizontalOffset": -28,
+        "bottom": -24
       }
     }
   },
@@ -263,19 +211,15 @@
     "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": -14
+        "horizontalOffset": -52
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": -14
+        "horizontalOffset": -40,
+        "bottom": -12
       },
       "SORT_ROWS": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_CONTAINER": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_PLAYER": {
-        "horizontalOffset": -14
+        "horizontalOffset": -28,
+        "bottom": -24
       }
     }
   },
@@ -283,19 +227,15 @@
     "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": -14
+        "horizontalOffset": -52
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": -14
+        "horizontalOffset": -40,
+        "bottom": -12
       },
       "SORT_ROWS": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_CONTAINER": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_PLAYER": {
-        "horizontalOffset": -14
+        "horizontalOffset": -28,
+        "bottom": -24
       }
     }
   },
@@ -303,19 +243,15 @@
     "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": -14
+        "horizontalOffset": -52
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": -14
+        "horizontalOffset": -40,
+        "bottom": -12
       },
       "SORT_ROWS": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_CONTAINER": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_PLAYER": {
-        "horizontalOffset": -14
+        "horizontalOffset": -28,
+        "bottom": -24
       }
     }
   },
@@ -323,19 +259,15 @@
     "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": -14
+        "horizontalOffset": -52
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": -14
+        "horizontalOffset": -40,
+        "bottom": -12
       },
       "SORT_ROWS": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_CONTAINER": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_PLAYER": {
-        "horizontalOffset": -14
+        "horizontalOffset": -28,
+        "bottom": -24
       }
     }
   },
@@ -343,19 +275,15 @@
     "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": -14
+        "horizontalOffset": -52
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": -14
+        "horizontalOffset": -40,
+        "bottom": -12
       },
       "SORT_ROWS": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_CONTAINER": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_PLAYER": {
-        "horizontalOffset": -14
+        "horizontalOffset": -28,
+        "bottom": -24
       }
     }
   },
@@ -363,19 +291,15 @@
     "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": -14
+        "horizontalOffset": -52
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": -14
+        "horizontalOffset": -40,
+        "bottom": -12
       },
       "SORT_ROWS": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_CONTAINER": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_PLAYER": {
-        "horizontalOffset": -14
+        "horizontalOffset": -28,
+        "bottom": -24
       }
     }
   },
@@ -383,19 +307,15 @@
     "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": -14
+        "horizontalOffset": -52
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": -14
+        "horizontalOffset": -40,
+        "bottom": -12
       },
       "SORT_ROWS": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_CONTAINER": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_PLAYER": {
-        "horizontalOffset": -14
+        "horizontalOffset": -28,
+        "bottom": -24
       }
     }
   },
@@ -403,19 +323,15 @@
     "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": -14
+        "horizontalOffset": -52
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": -14
+        "horizontalOffset": -40,
+        "bottom": -12
       },
       "SORT_ROWS": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_CONTAINER": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_PLAYER": {
-        "horizontalOffset": -14
+        "horizontalOffset": -28,
+        "bottom": -24
       }
     }
   },
@@ -423,19 +339,15 @@
     "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": -14
+        "horizontalOffset": -52
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": -14
+        "horizontalOffset": -40,
+        "bottom": -12
       },
       "SORT_ROWS": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_CONTAINER": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_PLAYER": {
-        "horizontalOffset": -14
+        "horizontalOffset": -28,
+        "bottom": -24
       }
     }
   },
@@ -443,19 +355,15 @@
     "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": -14
+        "horizontalOffset": -52
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": -14
+        "horizontalOffset": -40,
+        "bottom": -12
       },
       "SORT_ROWS": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_CONTAINER": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_PLAYER": {
-        "horizontalOffset": -14
+        "horizontalOffset": -28,
+        "bottom": -24
       }
     }
   },
@@ -463,19 +371,15 @@
     "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": -14
+        "horizontalOffset": -52
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": -14
+        "horizontalOffset": -40,
+        "bottom": -12
       },
       "SORT_ROWS": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_CONTAINER": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_PLAYER": {
-        "horizontalOffset": -14
+        "horizontalOffset": -28,
+        "bottom": -24
       }
     }
   },
@@ -483,19 +387,15 @@
     "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": -14
+        "horizontalOffset": -52
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": -14
+        "horizontalOffset": -40,
+        "bottom": -12
       },
       "SORT_ROWS": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_CONTAINER": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_PLAYER": {
-        "horizontalOffset": -14
+        "horizontalOffset": -28,
+        "bottom": -24
       }
     }
   },
@@ -503,19 +403,15 @@
     "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": -14
+        "horizontalOffset": -52
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": -14
+        "horizontalOffset": -40,
+        "bottom": -12
       },
       "SORT_ROWS": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_CONTAINER": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_PLAYER": {
-        "horizontalOffset": -14
+        "horizontalOffset": -28,
+        "bottom": -24
       }
     }
   },
@@ -523,19 +419,15 @@
     "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": -14
+        "horizontalOffset": -52
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": -14
+        "horizontalOffset": -40,
+        "bottom": -12
       },
       "SORT_ROWS": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_CONTAINER": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_PLAYER": {
-        "horizontalOffset": -14
+        "horizontalOffset": -28,
+        "bottom": -24
       }
     }
   },
@@ -543,19 +435,15 @@
     "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": -14
+        "horizontalOffset": -52
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": -14
+        "horizontalOffset": -40,
+        "bottom": -12
       },
       "SORT_ROWS": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_CONTAINER": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_PLAYER": {
-        "horizontalOffset": -14
+        "horizontalOffset": -28,
+        "bottom": -24
       }
     }
   },
@@ -563,19 +451,15 @@
     "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": -14
+        "horizontalOffset": -52
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": -14
+        "horizontalOffset": -40,
+        "bottom": -12
       },
       "SORT_ROWS": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_CONTAINER": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_PLAYER": {
-        "horizontalOffset": -14
+        "horizontalOffset": -28,
+        "bottom": -24
       }
     }
   },
@@ -583,19 +467,15 @@
     "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": -14
+        "horizontalOffset": -52
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": -14
+        "horizontalOffset": -40,
+        "bottom": -12
       },
       "SORT_ROWS": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_CONTAINER": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_PLAYER": {
-        "horizontalOffset": -14
+        "horizontalOffset": -28,
+        "bottom": -24
       }
     }
   },
@@ -603,19 +483,15 @@
     "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": -14
+        "horizontalOffset": -52
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": -14
+        "horizontalOffset": -40,
+        "bottom": -12
       },
       "SORT_ROWS": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_CONTAINER": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_PLAYER": {
-        "horizontalOffset": -14
+        "horizontalOffset": -28,
+        "bottom": -24
       }
     }
   },
@@ -623,19 +499,15 @@
     "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": -14
+        "horizontalOffset": -52
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": -14
+        "horizontalOffset": -40,
+        "bottom": -12
       },
       "SORT_ROWS": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_CONTAINER": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_PLAYER": {
-        "horizontalOffset": -14
+        "horizontalOffset": -28,
+        "bottom": -24
       }
     }
   },
@@ -643,19 +515,15 @@
     "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": -14
+        "horizontalOffset": -52
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": -14
+        "horizontalOffset": -40,
+        "bottom": -12
       },
       "SORT_ROWS": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_CONTAINER": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_PLAYER": {
-        "horizontalOffset": -14
+        "horizontalOffset": -28,
+        "bottom": -24
       }
     }
   },
@@ -663,19 +531,15 @@
     "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": -14
+        "horizontalOffset": -52
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": -14
+        "horizontalOffset": -40,
+        "bottom": -12
       },
       "SORT_ROWS": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_CONTAINER": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_PLAYER": {
-        "horizontalOffset": -14
+        "horizontalOffset": -28,
+        "bottom": -24
       }
     }
   },
@@ -683,19 +547,15 @@
     "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": -14
+        "horizontalOffset": -52
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": -14
+        "horizontalOffset": -40,
+        "bottom": -12
       },
       "SORT_ROWS": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_CONTAINER": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_PLAYER": {
-        "horizontalOffset": -14
+        "horizontalOffset": -28,
+        "bottom": -24
       }
     }
   },
@@ -703,19 +563,15 @@
     "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": -14
+        "horizontalOffset": -52
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": -14
+        "horizontalOffset": -40,
+        "bottom": -12
       },
       "SORT_ROWS": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_CONTAINER": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_PLAYER": {
-        "horizontalOffset": -14
+        "horizontalOffset": -28,
+        "bottom": -24
       }
     }
   },
@@ -723,19 +579,15 @@
     "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": -14
+        "horizontalOffset": -52
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": -14
+        "horizontalOffset": -40,
+        "bottom": -12
       },
       "SORT_ROWS": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_CONTAINER": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_PLAYER": {
-        "horizontalOffset": -14
+        "horizontalOffset": -28,
+        "bottom": -24
       }
     }
   },
@@ -743,19 +595,15 @@
     "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": -14
+        "horizontalOffset": -52
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": -14
+        "horizontalOffset": -40,
+        "bottom": -12
       },
       "SORT_ROWS": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_CONTAINER": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_PLAYER": {
-        "horizontalOffset": -14
+        "horizontalOffset": -28,
+        "bottom": -24
       }
     }
   },
@@ -763,19 +611,15 @@
     "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": -14
+        "horizontalOffset": -52
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": -14
+        "horizontalOffset": -40,
+        "bottom": -12
       },
       "SORT_ROWS": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_CONTAINER": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_PLAYER": {
-        "horizontalOffset": -14
+        "horizontalOffset": -28,
+        "bottom": -24
       }
     }
   },
@@ -783,19 +627,15 @@
     "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": -14
+        "horizontalOffset": -52
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": -14
+        "horizontalOffset": -40,
+        "bottom": -12
       },
       "SORT_ROWS": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_CONTAINER": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_PLAYER": {
-        "horizontalOffset": -14
+        "horizontalOffset": -28,
+        "bottom": -24
       }
     }
   },
@@ -803,19 +643,15 @@
     "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": -14
+        "horizontalOffset": -52
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": -14
+        "horizontalOffset": -40,
+        "bottom": -12
       },
       "SORT_ROWS": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_CONTAINER": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_PLAYER": {
-        "horizontalOffset": -14
+        "horizontalOffset": -28,
+        "bottom": -24
       }
     }
   },
@@ -823,19 +659,15 @@
     "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": -14
+        "horizontalOffset": -52
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": -14
+        "horizontalOffset": -40,
+        "bottom": -12
       },
       "SORT_ROWS": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_CONTAINER": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_PLAYER": {
-        "horizontalOffset": -14
+        "horizontalOffset": -28,
+        "bottom": -24
       }
     }
   },
@@ -843,19 +675,15 @@
     "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": -14
+        "horizontalOffset": -52
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": -14
+        "horizontalOffset": -40,
+        "bottom": -12
       },
       "SORT_ROWS": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_CONTAINER": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_PLAYER": {
-        "horizontalOffset": -14
+        "horizontalOffset": -28,
+        "bottom": -24
       }
     }
   },
@@ -863,19 +691,15 @@
     "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": -14
+        "horizontalOffset": -52
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": -14
+        "horizontalOffset": -40,
+        "bottom": -12
       },
       "SORT_ROWS": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_CONTAINER": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_PLAYER": {
-        "horizontalOffset": -14
+        "horizontalOffset": -28,
+        "bottom": -24
       }
     }
   },
@@ -883,19 +707,15 @@
     "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": -14
+        "horizontalOffset": -52
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": -14
+        "horizontalOffset": -40,
+        "bottom": -12
       },
       "SORT_ROWS": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_CONTAINER": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_PLAYER": {
-        "horizontalOffset": -14
+        "horizontalOffset": -28,
+        "bottom": -24
       }
     }
   },
@@ -903,19 +723,15 @@
     "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": -14
+        "horizontalOffset": -52
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": -14
+        "horizontalOffset": -40,
+        "bottom": -12
       },
       "SORT_ROWS": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_CONTAINER": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_PLAYER": {
-        "horizontalOffset": -14
+        "horizontalOffset": -28,
+        "bottom": -24
       }
     }
   },
@@ -923,19 +739,15 @@
     "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": -14
+        "horizontalOffset": -52
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": -14
+        "horizontalOffset": -40,
+        "bottom": -12
       },
       "SORT_ROWS": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_CONTAINER": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_PLAYER": {
-        "horizontalOffset": -14
+        "horizontalOffset": -28,
+        "bottom": -24
       }
     }
   },
@@ -943,19 +755,15 @@
     "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": -14
+        "horizontalOffset": -52
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": -14
+        "horizontalOffset": -40,
+        "bottom": -12
       },
       "SORT_ROWS": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_CONTAINER": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_PLAYER": {
-        "horizontalOffset": -14
+        "horizontalOffset": -28,
+        "bottom": -24
       }
     }
   },
@@ -963,19 +771,15 @@
     "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": -14
+        "horizontalOffset": -52
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": -14
+        "horizontalOffset": -40,
+        "bottom": -12
       },
       "SORT_ROWS": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_CONTAINER": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_PLAYER": {
-        "horizontalOffset": -14
+        "horizontalOffset": -28,
+        "bottom": -24
       }
     }
   },
@@ -983,19 +787,15 @@
     "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": -14
+        "horizontalOffset": -52
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": -14
+        "horizontalOffset": -40,
+        "bottom": -12
       },
       "SORT_ROWS": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_CONTAINER": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_PLAYER": {
-        "horizontalOffset": -14
+        "horizontalOffset": -28,
+        "bottom": -24
       }
     }
   },
@@ -1003,19 +803,15 @@
     "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": -14
+        "horizontalOffset": -52
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": -14
+        "horizontalOffset": -40,
+        "bottom": -12
       },
       "SORT_ROWS": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_CONTAINER": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_PLAYER": {
-        "horizontalOffset": -14
+        "horizontalOffset": -28,
+        "bottom": -24
       }
     }
   },
@@ -1023,19 +819,15 @@
     "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": -14
+        "horizontalOffset": -52
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": -14
+        "horizontalOffset": -40,
+        "bottom": -12
       },
       "SORT_ROWS": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_CONTAINER": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_PLAYER": {
-        "horizontalOffset": -14
+        "horizontalOffset": -28,
+        "bottom": -24
       }
     }
   },
@@ -1043,19 +835,15 @@
     "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": -14
+        "horizontalOffset": -52
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": -14
+        "horizontalOffset": -40,
+        "bottom": -12
       },
       "SORT_ROWS": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_CONTAINER": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_PLAYER": {
-        "horizontalOffset": -14
+        "horizontalOffset": -28,
+        "bottom": -24
       }
     }
   },
@@ -1063,19 +851,15 @@
     "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": -14
+        "horizontalOffset": -52
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": -14
+        "horizontalOffset": -40,
+        "bottom": -12
       },
       "SORT_ROWS": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_CONTAINER": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_PLAYER": {
-        "horizontalOffset": -14
+        "horizontalOffset": -28,
+        "bottom": -24
       }
     }
   },
@@ -1083,19 +867,15 @@
     "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": -14
+        "horizontalOffset": -52
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": -14
+        "horizontalOffset": -40,
+        "bottom": -12
       },
       "SORT_ROWS": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_CONTAINER": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_PLAYER": {
-        "horizontalOffset": -14
+        "horizontalOffset": -28,
+        "bottom": -24
       }
     }
   },
@@ -1103,19 +883,15 @@
     "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": -14
+        "horizontalOffset": -52
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": -14
+        "horizontalOffset": -40,
+        "bottom": -12
       },
       "SORT_ROWS": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_CONTAINER": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_PLAYER": {
-        "horizontalOffset": -14
+        "horizontalOffset": -28,
+        "bottom": -24
       }
     }
   },
@@ -1123,19 +899,15 @@
     "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": -14
+        "horizontalOffset": -52
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": -14
+        "horizontalOffset": -40,
+        "bottom": -12
       },
       "SORT_ROWS": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_CONTAINER": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_PLAYER": {
-        "horizontalOffset": -14
+        "horizontalOffset": -28,
+        "bottom": -24
       }
     }
   },
@@ -1143,19 +915,15 @@
     "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": -14
+        "horizontalOffset": -52
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": -14
+        "horizontalOffset": -40,
+        "bottom": -12
       },
       "SORT_ROWS": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_CONTAINER": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_PLAYER": {
-        "horizontalOffset": -14
+        "horizontalOffset": -28,
+        "bottom": -24
       }
     }
   },
@@ -1163,19 +931,15 @@
     "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": -14
+        "horizontalOffset": -52
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": -14
+        "horizontalOffset": -40,
+        "bottom": -12
       },
       "SORT_ROWS": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_CONTAINER": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_PLAYER": {
-        "horizontalOffset": -14
+        "horizontalOffset": -28,
+        "bottom": -24
       }
     }
   },
@@ -1183,19 +947,15 @@
     "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": -14
+        "horizontalOffset": -52
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": -14
+        "horizontalOffset": -40,
+        "bottom": -12
       },
       "SORT_ROWS": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_CONTAINER": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_PLAYER": {
-        "horizontalOffset": -14
+        "horizontalOffset": -28,
+        "bottom": -24
       }
     }
   },
@@ -1203,19 +963,15 @@
     "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": -14
+        "horizontalOffset": -52
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": -14
+        "horizontalOffset": -40,
+        "bottom": -12
       },
       "SORT_ROWS": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_CONTAINER": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_PLAYER": {
-        "horizontalOffset": -14
+        "horizontalOffset": -28,
+        "bottom": -24
       }
     }
   },
@@ -1223,19 +979,15 @@
     "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": -14
+        "horizontalOffset": -52
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": -14
+        "horizontalOffset": -40,
+        "bottom": -12
       },
       "SORT_ROWS": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_CONTAINER": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_PLAYER": {
-        "horizontalOffset": -14
+        "horizontalOffset": -28,
+        "bottom": -24
       }
     }
   },
@@ -1243,19 +995,15 @@
     "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": -14
+        "horizontalOffset": -52
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": -14
+        "horizontalOffset": -40,
+        "bottom": -12
       },
       "SORT_ROWS": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_CONTAINER": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_PLAYER": {
-        "horizontalOffset": -14
+        "horizontalOffset": -28,
+        "bottom": -24
       }
     }
   },
@@ -1263,19 +1011,15 @@
     "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": -14
+        "horizontalOffset": -52
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": -14
+        "horizontalOffset": -40,
+        "bottom": -12
       },
       "SORT_ROWS": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_CONTAINER": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_PLAYER": {
-        "horizontalOffset": -14
+        "horizontalOffset": -28,
+        "bottom": -24
       }
     }
   },
@@ -1283,19 +1027,15 @@
     "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": -14
+        "horizontalOffset": -52
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": -14
+        "horizontalOffset": -40,
+        "bottom": -12
       },
       "SORT_ROWS": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_CONTAINER": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_PLAYER": {
-        "horizontalOffset": -14
+        "horizontalOffset": -28,
+        "bottom": -24
       }
     }
   },
@@ -1303,19 +1043,15 @@
     "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": -14
+        "horizontalOffset": -52
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": -14
+        "horizontalOffset": -40,
+        "bottom": -12
       },
       "SORT_ROWS": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_CONTAINER": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_PLAYER": {
-        "horizontalOffset": -14
+        "horizontalOffset": -28,
+        "bottom": -24
       }
     }
   },
@@ -1323,19 +1059,15 @@
     "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": -14
+        "horizontalOffset": -52
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": -14
+        "horizontalOffset": -40,
+        "bottom": -12
       },
       "SORT_ROWS": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_CONTAINER": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_PLAYER": {
-        "horizontalOffset": -14
+        "horizontalOffset": -28,
+        "bottom": -24
       }
     }
   },
@@ -1343,19 +1075,15 @@
     "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": -14
+        "horizontalOffset": -52
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": -14
+        "horizontalOffset": -40,
+        "bottom": -12
       },
       "SORT_ROWS": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_CONTAINER": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_PLAYER": {
-        "horizontalOffset": -14
+        "horizontalOffset": -28,
+        "bottom": -24
       }
     }
   },
@@ -1363,19 +1091,15 @@
     "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": -14
+        "horizontalOffset": -52
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": -14
+        "horizontalOffset": -40,
+        "bottom": -12
       },
       "SORT_ROWS": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_CONTAINER": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_PLAYER": {
-        "horizontalOffset": -14
+        "horizontalOffset": -28,
+        "bottom": -24
       }
     }
   },
@@ -1383,19 +1107,15 @@
     "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": -14
+        "horizontalOffset": -52
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": -14
+        "horizontalOffset": -40,
+        "bottom": -12
       },
       "SORT_ROWS": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_CONTAINER": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_PLAYER": {
-        "horizontalOffset": -14
+        "horizontalOffset": -28,
+        "bottom": -24
       }
     }
   },
@@ -1403,19 +1123,15 @@
     "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": -14
+        "horizontalOffset": -52
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": -14
+        "horizontalOffset": -40,
+        "bottom": -12
       },
       "SORT_ROWS": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_CONTAINER": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_PLAYER": {
-        "horizontalOffset": -14
+        "horizontalOffset": -28,
+        "bottom": -24
       }
     }
   },
@@ -1423,19 +1139,15 @@
     "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": -14
+        "horizontalOffset": -52
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": -14
+        "horizontalOffset": -40,
+        "bottom": -12
       },
       "SORT_ROWS": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_CONTAINER": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_PLAYER": {
-        "horizontalOffset": -14
+        "horizontalOffset": -28,
+        "bottom": -24
       }
     }
   },
@@ -1443,19 +1155,15 @@
     "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": -14
+        "horizontalOffset": -52
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": -14
+        "horizontalOffset": -40,
+        "bottom": -12
       },
       "SORT_ROWS": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_CONTAINER": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_PLAYER": {
-        "horizontalOffset": -14
+        "horizontalOffset": -28,
+        "bottom": -24
       }
     }
   },
@@ -1463,19 +1171,15 @@
     "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": -14
+        "horizontalOffset": -52
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": -14
+        "horizontalOffset": -40,
+        "bottom": -12
       },
       "SORT_ROWS": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_CONTAINER": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_PLAYER": {
-        "horizontalOffset": -14
+        "horizontalOffset": -28,
+        "bottom": -24
       }
     }
   },
@@ -1483,19 +1187,15 @@
     "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": -14
+        "horizontalOffset": -52
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": -14
+        "horizontalOffset": -40,
+        "bottom": -12
       },
       "SORT_ROWS": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_CONTAINER": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_PLAYER": {
-        "horizontalOffset": -14
+        "horizontalOffset": -28,
+        "bottom": -24
       }
     }
   },
@@ -1503,19 +1203,15 @@
     "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": -14
+        "horizontalOffset": -52
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": -14
+        "horizontalOffset": -40,
+        "bottom": -12
       },
       "SORT_ROWS": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_CONTAINER": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_PLAYER": {
-        "horizontalOffset": -14
+        "horizontalOffset": -28,
+        "bottom": -24
       }
     }
   },
@@ -1523,19 +1219,15 @@
     "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": -14
+        "horizontalOffset": -52
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": -14
+        "horizontalOffset": -40,
+        "bottom": -12
       },
       "SORT_ROWS": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_CONTAINER": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_PLAYER": {
-        "horizontalOffset": -14
+        "horizontalOffset": -28,
+        "bottom": -24
       }
     }
   },
@@ -1543,19 +1235,15 @@
     "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": -14
+        "horizontalOffset": -52
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": -14
+        "horizontalOffset": -40,
+        "bottom": -12
       },
       "SORT_ROWS": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_CONTAINER": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_PLAYER": {
-        "horizontalOffset": -14
+        "horizontalOffset": -28,
+        "bottom": -24
       }
     }
   },
@@ -1563,19 +1251,15 @@
     "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": -14
+        "horizontalOffset": -52
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": -14
+        "horizontalOffset": -40,
+        "bottom": -12
       },
       "SORT_ROWS": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_CONTAINER": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_PLAYER": {
-        "horizontalOffset": -14
+        "horizontalOffset": -28,
+        "bottom": -24
       }
     }
   },
@@ -1583,19 +1267,15 @@
     "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": -14
+        "horizontalOffset": -52
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": -14
+        "horizontalOffset": -40,
+        "bottom": -12
       },
       "SORT_ROWS": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_CONTAINER": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_PLAYER": {
-        "horizontalOffset": -14
+        "horizontalOffset": -28,
+        "bottom": -24
       }
     }
   },
@@ -1603,19 +1283,15 @@
     "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": -14
+        "horizontalOffset": -52
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": -14
+        "horizontalOffset": -40,
+        "bottom": -12
       },
       "SORT_ROWS": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_CONTAINER": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_PLAYER": {
-        "horizontalOffset": -14
+        "horizontalOffset": -28,
+        "bottom": -24
       }
     }
   },
@@ -1623,19 +1299,15 @@
     "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": -14
+        "horizontalOffset": -52
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": -14
+        "horizontalOffset": -40,
+        "bottom": -12
       },
       "SORT_ROWS": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_CONTAINER": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_PLAYER": {
-        "horizontalOffset": -14
+        "horizontalOffset": -28,
+        "bottom": -24
       }
     }
   },
@@ -1643,19 +1315,15 @@
     "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": -14
+        "horizontalOffset": -52
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": -14
+        "horizontalOffset": -40,
+        "bottom": -12
       },
       "SORT_ROWS": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_CONTAINER": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_PLAYER": {
-        "horizontalOffset": -14
+        "horizontalOffset": -28,
+        "bottom": -24
       }
     }
   },
@@ -1663,19 +1331,15 @@
     "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": -14
+        "horizontalOffset": -52
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": -14
+        "horizontalOffset": -40,
+        "bottom": -12
       },
       "SORT_ROWS": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_CONTAINER": {
-        "horizontalOffset": -14
-      },
-      "MOVE_TO_PLAYER": {
-        "horizontalOffset": -14
+        "horizontalOffset": -28,
+        "bottom": -24
       }
     }
   }
