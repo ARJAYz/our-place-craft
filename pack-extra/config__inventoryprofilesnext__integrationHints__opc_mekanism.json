@@ -1,1597 +1,1681 @@
 {
   "mekanism.client.gui.GuiBoilerStats": {
+    "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_ROWS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_CONTAINER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_PLAYER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       }
     }
   },
   "mekanism.client.gui.GuiChemicalTank": {
+    "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_ROWS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_CONTAINER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_PLAYER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       }
     }
   },
   "mekanism.client.gui.GuiDimensionalStabilizer": {
+    "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_ROWS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_CONTAINER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_PLAYER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       }
     }
   },
   "mekanism.client.gui.GuiDynamicTank": {
+    "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_ROWS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_CONTAINER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_PLAYER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       }
     }
   },
   "mekanism.client.gui.GuiEnergyCube": {
+    "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_ROWS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_CONTAINER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_PLAYER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       }
     }
   },
   "mekanism.client.gui.GuiFilterHolder": {
+    "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_ROWS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_CONTAINER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_PLAYER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       }
     }
   },
   "mekanism.client.gui.GuiFluidTank": {
+    "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_ROWS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_CONTAINER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_PLAYER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       }
     }
   },
   "mekanism.client.gui.GuiInductionMatrix": {
+    "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_ROWS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_CONTAINER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_PLAYER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       }
     }
   },
   "mekanism.client.gui.GuiLaserAmplifier": {
+    "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_ROWS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_CONTAINER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_PLAYER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       }
     }
   },
   "mekanism.client.gui.GuiLaserTractorBeam": {
+    "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_ROWS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_CONTAINER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_PLAYER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       }
     }
   },
   "mekanism.client.gui.GuiLogisticalSorter": {
+    "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_ROWS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_CONTAINER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_PLAYER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       }
     }
   },
   "mekanism.client.gui.GuiMatrixStats": {
+    "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_ROWS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_CONTAINER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_PLAYER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       }
     }
   },
   "mekanism.client.gui.GuiModificationStation": {
+    "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_ROWS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_CONTAINER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_PLAYER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       }
     }
   },
   "mekanism.client.gui.GuiQuantumEntangloporter": {
+    "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_ROWS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_CONTAINER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_PLAYER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       }
     }
   },
   "mekanism.client.gui.GuiSPS": {
+    "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_ROWS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_CONTAINER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_PLAYER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       }
     }
   },
   "mekanism.client.gui.GuiSecurityDesk": {
+    "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_ROWS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_CONTAINER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_PLAYER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       }
     }
   },
   "mekanism.client.gui.GuiTeleporter": {
+    "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_ROWS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_CONTAINER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_PLAYER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       }
     }
   },
   "mekanism.client.gui.GuiThermalEvaporationController": {
+    "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_ROWS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_CONTAINER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_PLAYER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       }
     }
   },
   "mekanism.client.gui.GuiThermoelectricBoiler": {
+    "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_ROWS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_CONTAINER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_PLAYER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       }
     }
   },
   "mekanism.client.gui.machine.GuiAdvancedElectricMachine": {
+    "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_ROWS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_CONTAINER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_PLAYER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       }
     }
   },
   "mekanism.client.gui.machine.GuiAntiprotonicNucleosynthesizer": {
+    "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_ROWS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_CONTAINER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_PLAYER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       }
     }
   },
   "mekanism.client.gui.machine.GuiChemicalCrystallizer": {
+    "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_ROWS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_CONTAINER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_PLAYER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       }
     }
   },
   "mekanism.client.gui.machine.GuiChemicalDissolutionChamber": {
+    "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_ROWS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_CONTAINER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_PLAYER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       }
     }
   },
   "mekanism.client.gui.machine.GuiChemicalInfuser": {
+    "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_ROWS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_CONTAINER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_PLAYER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       }
     }
   },
   "mekanism.client.gui.machine.GuiChemicalOxidizer": {
+    "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_ROWS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_CONTAINER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_PLAYER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       }
     }
   },
   "mekanism.client.gui.machine.GuiChemicalWasher": {
+    "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_ROWS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_CONTAINER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_PLAYER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       }
     }
   },
   "mekanism.client.gui.machine.GuiCombiner": {
+    "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_ROWS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_CONTAINER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_PLAYER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       }
     }
   },
   "mekanism.client.gui.machine.GuiDigitalMiner": {
+    "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_ROWS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_CONTAINER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_PLAYER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       }
     }
   },
   "mekanism.client.gui.machine.GuiElectricMachine": {
+    "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_ROWS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_CONTAINER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_PLAYER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       }
     }
   },
   "mekanism.client.gui.machine.GuiElectricPump": {
+    "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_ROWS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_CONTAINER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_PLAYER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       }
     }
   },
   "mekanism.client.gui.machine.GuiElectrolyticSeparator": {
+    "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_ROWS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_CONTAINER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_PLAYER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       }
     }
   },
   "mekanism.client.gui.machine.GuiFactory": {
+    "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_ROWS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_CONTAINER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_PLAYER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       }
     }
   },
   "mekanism.client.gui.machine.GuiFluidicPlenisher": {
+    "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_ROWS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_CONTAINER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_PLAYER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       }
     }
   },
   "mekanism.client.gui.machine.GuiFormulaicAssemblicator": {
+    "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_ROWS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_CONTAINER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_PLAYER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       }
     }
   },
   "mekanism.client.gui.machine.GuiFuelwoodHeater": {
+    "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_ROWS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_CONTAINER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_PLAYER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       }
     }
   },
   "mekanism.client.gui.machine.GuiIsotopicCentrifuge": {
+    "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_ROWS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_CONTAINER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_PLAYER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       }
     }
   },
   "mekanism.client.gui.machine.GuiMetallurgicInfuser": {
+    "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_ROWS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_CONTAINER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_PLAYER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       }
     }
   },
   "mekanism.client.gui.machine.GuiNutritionalLiquifier": {
+    "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_ROWS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_CONTAINER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_PLAYER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       }
     }
   },
   "mekanism.client.gui.machine.GuiOredictionificator": {
+    "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_ROWS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_CONTAINER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_PLAYER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       }
     }
   },
   "mekanism.client.gui.machine.GuiPRC": {
+    "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_ROWS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_CONTAINER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_PLAYER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       }
     }
   },
   "mekanism.client.gui.machine.GuiPaintingMachine": {
+    "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_ROWS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_CONTAINER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_PLAYER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       }
     }
   },
   "mekanism.client.gui.machine.GuiPigmentExtractor": {
+    "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_ROWS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_CONTAINER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_PLAYER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       }
     }
   },
   "mekanism.client.gui.machine.GuiPigmentMixer": {
+    "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_ROWS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_CONTAINER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_PLAYER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       }
     }
   },
   "mekanism.client.gui.machine.GuiPrecisionSawmill": {
+    "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_ROWS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_CONTAINER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_PLAYER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       }
     }
   },
   "mekanism.client.gui.machine.GuiResistiveHeater": {
+    "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_ROWS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_CONTAINER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_PLAYER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       }
     }
   },
   "mekanism.client.gui.machine.GuiRotaryCondensentrator": {
+    "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_ROWS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_CONTAINER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_PLAYER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       }
     }
   },
   "mekanism.client.gui.machine.GuiSolarNeutronActivator": {
+    "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_ROWS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_CONTAINER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_PLAYER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       }
     }
   },
   "mekanism.generators.client.gui.GuiFissionReactor": {
+    "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_ROWS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_CONTAINER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_PLAYER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       }
     }
   },
   "mekanism.generators.client.gui.GuiFissionReactorLogicAdapter": {
+    "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_ROWS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_CONTAINER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_PLAYER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       }
     }
   },
   "mekanism.generators.client.gui.GuiFissionReactorStats": {
+    "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_ROWS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_CONTAINER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_PLAYER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       }
     }
   },
   "mekanism.generators.client.gui.GuiFusionReactorController": {
+    "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_ROWS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_CONTAINER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_PLAYER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       }
     }
   },
   "mekanism.generators.client.gui.GuiFusionReactorFuel": {
+    "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_ROWS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_CONTAINER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_PLAYER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       }
     }
   },
   "mekanism.generators.client.gui.GuiFusionReactorHeat": {
+    "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_ROWS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_CONTAINER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_PLAYER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       }
     }
   },
   "mekanism.generators.client.gui.GuiFusionReactorInfo": {
+    "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_ROWS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_CONTAINER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_PLAYER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       }
     }
   },
   "mekanism.generators.client.gui.GuiFusionReactorLogicAdapter": {
+    "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_ROWS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_CONTAINER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_PLAYER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       }
     }
   },
   "mekanism.generators.client.gui.GuiFusionReactorStats": {
+    "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_ROWS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_CONTAINER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_PLAYER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       }
     }
   },
   "mekanism.generators.client.gui.GuiIndustrialTurbine": {
+    "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_ROWS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_CONTAINER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_PLAYER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       }
     }
   },
   "mekanism.generators.client.gui.GuiTurbineStats": {
+    "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_ROWS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_CONTAINER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_PLAYER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       }
     }
   },
   "com.jerry.mekaf.client.gui.machine.GuiAdvancedFactory": {
+    "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_ROWS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_CONTAINER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_PLAYER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       }
     }
   },
   "com.jerry.meklg.client.gui.generator.GuiLargeGasGenerator": {
+    "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_ROWS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_CONTAINER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_PLAYER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       }
     }
   },
   "com.jerry.meklg.client.gui.generator.GuiLargeHeatGenerator": {
+    "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_ROWS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_CONTAINER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_PLAYER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       }
     }
   },
   "com.jerry.meklg.client.gui.generator.GuiLargeWindGenerator": {
+    "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_ROWS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_CONTAINER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_PLAYER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       }
     }
   },
   "com.jerry.meklg.client.gui.generator.GuiSolarHeatGenerator": {
+    "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_ROWS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_CONTAINER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_PLAYER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       }
     }
   },
   "com.jerry.meklm.client.gui.machine.GuiLargeAntiprotonicNucleosynthesizer": {
+    "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_ROWS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_CONTAINER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_PLAYER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       }
     }
   },
   "com.jerry.meklm.client.gui.machine.GuiLargeChemicalInfuser": {
+    "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_ROWS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_CONTAINER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_PLAYER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       }
     }
   },
   "com.jerry.meklm.client.gui.machine.GuiLargeElectrolyticSeparator": {
+    "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_ROWS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_CONTAINER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_PLAYER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       }
     }
   },
   "com.jerry.meklm.client.gui.machine.GuiLargePigmentMixer": {
+    "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_ROWS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_CONTAINER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_PLAYER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       }
     }
   },
   "com.jerry.meklm.client.gui.machine.GuiLargeRotaryCondensentrator": {
+    "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_ROWS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_CONTAINER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_PLAYER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       }
     }
   },
   "com.jerry.meklm.client.gui.machine.GuiLargeSolarNeutronActivator": {
+    "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_ROWS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_CONTAINER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_PLAYER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       }
     }
   },
   "com.jerry.meklm.client.gui.machine.base.GuiLargeChemicalTank": {
+    "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_ROWS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_CONTAINER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_PLAYER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       }
     }
   },
   "com.jerry.mekmm.client.gui.GuiConnectListHolder": {
+    "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_ROWS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_CONTAINER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_PLAYER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       }
     }
   },
   "com.jerry.mekmm.client.gui.GuiWirelessChargingStation": {
+    "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_ROWS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_CONTAINER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_PLAYER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       }
     }
   },
   "com.jerry.mekmm.client.gui.GuiWirelessTransmissionStation": {
+    "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_ROWS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_CONTAINER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_PLAYER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       }
     }
   },
   "com.jerry.mekmm.client.gui.GuiWirelessTransmissionStationConfig": {
+    "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_ROWS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_CONTAINER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_PLAYER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       }
     }
   },
   "com.jerry.mekmm.client.gui.machine.GuiAmbientGasCollector": {
+    "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_ROWS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_CONTAINER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_PLAYER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       }
     }
   },
   "com.jerry.mekmm.client.gui.machine.GuiChemicalReplicator": {
+    "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_ROWS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_CONTAINER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_PLAYER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       }
     }
   },
   "com.jerry.mekmm.client.gui.machine.GuiFluidReplicator": {
+    "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_ROWS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_CONTAINER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_PLAYER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       }
     }
   },
   "com.jerry.mekmm.client.gui.machine.GuiMoreMachineFactory": {
+    "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_ROWS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_CONTAINER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_PLAYER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       }
     }
   },
   "com.jerry.mekmm.client.gui.machine.GuiPlantingStation": {
+    "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_ROWS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_CONTAINER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_PLAYER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       }
     }
   },
   "com.jerry.mekmm.client.gui.machine.GuiPresser": {
+    "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_ROWS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_CONTAINER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_PLAYER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       }
     }
   },
   "com.jerry.mekmm.client.gui.machine.GuiRecycler": {
+    "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_ROWS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_CONTAINER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_PLAYER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       }
     }
   },
   "com.jerry.mekmm.client.gui.machine.GuiReplicator": {
+    "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_ROWS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_CONTAINER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_PLAYER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       }
     }
   },
   "com.jerry.mekmm.client.gui.machine.GuiStamper": {
+    "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_ROWS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_CONTAINER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_PLAYER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       }
     }
   },
   "com.jerry.mekmm.client.gui.window.connect.GuiViewConnection": {
+    "playerSideOnly": true,
     "buttonHints": {
       "SORT": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_COLUMNS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "SORT_ROWS": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_CONTAINER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       },
       "MOVE_TO_PLAYER": {
-        "horizontalOffset": 18
+        "horizontalOffset": -14
       }
     }
   }
