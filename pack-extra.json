@@ -1,5 +1,5 @@
 {
-  "version": "20261220-5",
+  "version": "20261220-6",
   "notes": "Mekanism: кнопки сортировки столбиком справа за рамкой окна",
   "files": [
     {
@@ -329,7 +329,7 @@
     {
       "path": "config/inventoryprofilesnext/integrationHints/opc_mekanism.json",
       "file": "config__inventoryprofilesnext__integrationHints__opc_mekanism.json",
-      "sha1": "32a44092555f6687044f703b65e4f8ab0adf0d44",
+      "sha1": "f05f37330c55ab3b43a261c4081d321a842d5e8f",
       "size": 30959
     }
   ],
