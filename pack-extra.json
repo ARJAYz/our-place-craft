@@ -1,6 +1,6 @@
 {
-  "version": "20261220-9",
-  "notes": "Добавлен мод More Mekanism Processing: переработка руд других модов в машинах Mekanism",
+  "version": "20261220-10",
+  "notes": "Совместимость руд Industrial Upgrade (алюминий, бор) с More Mekanism Processing",
   "files": [
     {
       "path": "mods/createdieselgenerators-1.21.1-1.3.15.jar",
@@ -337,6 +337,12 @@
       "file": "mods__MoreMekanismProcessing-1.21.1-6.8.jar",
       "sha1": "f4dbb8c2307f3ff6ca31229068ea0243659a5c7e",
       "size": 712991
+    },
+    {
+      "path": "kubejs/server_scripts/mmp_compat.js",
+      "file": "kubejs__server_scripts__mmp_compat.js",
+      "sha1": "e8db409d0ad4ecca51343d9e894d7a366ea5703b",
+      "size": 1172
     }
   ],
   "remove": [
