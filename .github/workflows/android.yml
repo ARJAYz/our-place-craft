@@ -1,0 +1,83 @@
+name: Android launcher
+on:
+  push:
+    branches: [android-src]
+  workflow_dispatch:
+permissions:
+  contents: write
+env:
+  ZALITH_REPO: https://github.com/ZalithLauncher/ZalithLauncher2
+  ZALITH_COMMIT: 3eadf0f
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Get Zalith Launcher 2 sources
+        run: |
+          git clone --filter=blob:none "$ZALITH_REPO" zalith
+          cd zalith
+          git checkout "$ZALITH_COMMIT"
+          git submodule update --init --recursive
+
+      - name: Apply Our Place Craft changes
+        run: |
+          V=$(TZ=Europe/Berlin date +%Y%m%d-%H%M)
+          echo "V=$V" >> $GITHUB_ENV
+          export OPC_VERSION_NAME="OPC-$V"
+          export OPC_VERSION_CODE=$(( $(date +%s) / 60 ))
+          bash android/apply.sh "$PWD/zalith"
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      - uses: gradle/actions/setup-gradle@v4
+
+      - name: Android NDK
+        run: |
+          ndk=$(ls -d "$ANDROID_HOME"/ndk/* 2>/dev/null | sort -V | tail -1)
+          if [ -z "$ndk" ] || [ ! -f "$ndk/source.properties" ]; then
+            sdkmanager --install "ndk;27.0.12077973"
+            ndk=$(ls -d "$ANDROID_HOME"/ndk/* | sort -V | tail -1)
+          fi
+          echo "ANDROID_NDK_HOME=$ndk" >> "$GITHUB_ENV"
+
+      - name: Build APK (arm64)
+        run: |
+          set -o pipefail
+          cd zalith
+          chmod +x gradlew
+          ./gradlew ZalithLauncher:assembleDebug -Darch=arm64 --stacktrace 2>&1 | tee ../build-log.txt
+
+      - name: Publish APK
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          APK=$(ls zalith/ZalithLauncher/build/outputs/apk/debug/*.apk | head -1)
+          cp "$APK" OurPlaceCraft-Android.apk
+          SHA=$(sha256sum OurPlaceCraft-Android.apk | cut -d' ' -f1)
+          SIZE=$(stat -c%s OurPlaceCraft-Android.apk)
+          printf '{\n  "version": "%s",\n  "sha256": "%s",\n  "size": %s\n}\n' "$V" "$SHA" "$SIZE" > android.json
+          # prerelease + latest=false: must never replace the pack release that the launchers read as "latest"
+          if ! gh release view android --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            gh release create android --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --prerelease --latest=false \
+              --title "Our Place Craft для Android" --notes "Лаунчер Our Place Craft для Android (на основе Zalith Launcher 2, GPL-3.0)."
+          fi
+          gh release upload android OurPlaceCraft-Android.apk android.json --clobber --repo "$GITHUB_REPOSITORY"
+
+      - name: Save log on failure
+        if: failure()
+        run: |
+          git config user.name "ARJAYz"
+          git config user.email "ARJAYz@users.noreply.github.com"
+          cp build-log.txt /tmp/build-log.txt 2>/dev/null || echo "no build log (failed before build)" > /tmp/build-log.txt
+          tail -c 400000 /tmp/build-log.txt > /tmp/tail.txt
+          git checkout --orphan ci-log-android
+          git rm -rfq . || true
+          cp /tmp/tail.txt build-log.txt
+          git add build-log.txt
+          git commit -m "Android build log $(date)"
+          git push -f origin ci-log-android
